@@ -1,0 +1,12 @@
+[gd_resource type="ConfigFile" load_steps=2 format=2]
+
+[application]
+config/name="FuncalenderGame"
+config/description="A calendar-based small game ported from Python to Godot 4.5"
+config/icon=""
+
+[rendering]
+quality/driver/driver_name="GLES3"
+
+[autoload]
+GameState="res://autoload/GameState.gd"
